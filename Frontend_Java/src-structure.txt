@@ -1,0 +1,381 @@
+Folder PATH listing for volume DATA
+Volume serial number is 000000F5 E47D:9830
+D:\BAITAPJAVA\FRONTEND_JAVA\SRC
+|   App.css
+|   App.js
+|   App.test.js
+|   index.css
+|   index.js
+|   logo.svg
+|   reportWebVitals.js
+|   setupTests.js
+|   
++---api
+|       axiosClient.js
+|       PrivateRoute.jsx
+|       
++---assets
+|   +---css
+|   |       .DS_Store
+|   |       bootstrap-rtl.css
+|   |       bootstrap.css
+|   |       bootstrap.css.map
+|   |       responsive.css
+|   |       responsive.css.map
+|   |       ui.css
+|   |       ui.css.map
+|   |       
+|   +---fonts
+|   |   +---fontawesome
+|   |   |   |   .DS_Store
+|   |   |   |   
+|   |   |   +---css
+|   |   |   |       all.css
+|   |   |   |       all.min.css
+|   |   |   |       brands.css
+|   |   |   |       brands.min.css
+|   |   |   |       fontawesome.css
+|   |   |   |       fontawesome.min.css
+|   |   |   |       regular.css
+|   |   |   |       regular.min.css
+|   |   |   |       solid.css
+|   |   |   |       solid.min.css
+|   |   |   |       svg-with-js.css
+|   |   |   |       svg-with-js.min.css
+|   |   |   |       v4-shims.css
+|   |   |   |       v4-shims.min.css
+|   |   |   |       
+|   |   |   \---webfonts
+|   |   |           fa-brands-400.eot
+|   |   |           fa-brands-400.svg
+|   |   |           fa-brands-400.ttf
+|   |   |           fa-brands-400.woff
+|   |   |           fa-brands-400.woff2
+|   |   |           fa-regular-400.eot
+|   |   |           fa-regular-400.svg
+|   |   |           fa-regular-400.ttf
+|   |   |           fa-regular-400.woff
+|   |   |           fa-regular-400.woff2
+|   |   |           fa-solid-900.eot
+|   |   |           fa-solid-900.svg
+|   |   |           fa-solid-900.ttf
+|   |   |           fa-solid-900.woff
+|   |   |           fa-solid-900.woff2
+|   |   |           
+|   |   \---roboto
+|   |           font.css
+|   |           Roboto-Bold.ttf
+|   |           Roboto-Light.ttf
+|   |           Roboto-Medium.ttf
+|   |           Roboto-Regular.ttf
+|   |           Roboto-Thin.ttf
+|   |           
+|   +---images
+|   |   |   .DS_Store
+|   |   |   favicon.ico
+|   |   |   logo-white.png
+|   |   |   logo.png
+|   |   |   logo.svg
+|   |   |   
+|   |   +---avatars
+|   |   |       avatar1.jpg
+|   |   |       avatar2.jpg
+|   |   |       avatar3.jpg
+|   |   |       
+|   |   +---banners
+|   |   |       .DS_Store
+|   |   |       banner-item1.jpg
+|   |   |       banner-item2.jpg
+|   |   |       banner-item3.jpg
+|   |   |       banner1.jpg
+|   |   |       banner2.jpg
+|   |   |       banner3.jpg
+|   |   |       banner4.jpg
+|   |   |       banner5.jpg
+|   |   |       banner6.jpg
+|   |   |       banner7.jpg
+|   |   |       banner8.jpg
+|   |   |       banner9.jpg
+|   |   |       d96988ac-4e98-4387-9ce2-9720e6e910f7.png
+|   |   |       fbb28238-1406-4811-99d3-7c05abd73308.png
+|   |   |       slide-lg-1.jpg
+|   |   |       slide-lg-10.jpg
+|   |   |       slide-lg-11.jpg
+|   |   |       slide-lg-2.jpg
+|   |   |       slide-lg-3.jpg
+|   |   |       slide-lg-8.jpg
+|   |   |       slide1.jpg
+|   |   |       slide2.jpg
+|   |   |       slide3.jpg
+|   |   |       
+|   |   +---categorys
+|   |   |       0d166024-ac65-457d-955d-3b36d725eef8.png
+|   |   |       1086ab3c-7447-4fa5-823d-31b9378e8d58.png
+|   |   |       237f6015-1301-4f3c-a092-e19bdf91d28f.png
+|   |   |       81b48b50-8e77-4d58-8414-eaabb0bc040d.png
+|   |   |       9c142cb1-0eb4-49bb-a07c-8d6f0dd2a360.png
+|   |   |       cd37db24-ebf2-4ab3-be24-357a99798658.png
+|   |   |       f508cf72-0efc-438e-a327-4794ad2f7965.png
+|   |   |       
+|   |   +---icons
+|   |   |   |   .DS_Store
+|   |   |   |   pay-american-ex.png
+|   |   |   |   pay-bank.png
+|   |   |   |   pay-mastercard.png
+|   |   |   |   pay-visa-el.png
+|   |   |   |   pay-visa.png
+|   |   |   |   stars-active.svg
+|   |   |   |   starts-disable.svg
+|   |   |   |   
+|   |   |   \---flags
+|   |   |           AU.png
+|   |   |           AU@2x.png
+|   |   |           CN.png
+|   |   |           CN@2x.png
+|   |   |           DE.png
+|   |   |           DE@2x.png
+|   |   |           GB.png
+|   |   |           GB@2x.png
+|   |   |           IN.png
+|   |   |           IN@2x.png
+|   |   |           RU.png
+|   |   |           RU@2x.png
+|   |   |           TR.png
+|   |   |           TR@2x.png
+|   |   |           US.png
+|   |   |           US@2x.png
+|   |   |           UZ.png
+|   |   |           UZ@2x.png
+|   |   |           
+|   |   +---items
+|   |   |       .DS_Store
+|   |   |       1.jpg
+|   |   |       10.jpg
+|   |   |       11.jpg
+|   |   |       12.jpg
+|   |   |       13.jpg
+|   |   |       14.jpg
+|   |   |       15-1.jpg
+|   |   |       15-2.jpg
+|   |   |       15.jpg
+|   |   |       2.jpg
+|   |   |       3.jpg
+|   |   |       4.jpg
+|   |   |       5.jpg
+|   |   |       6.jpg
+|   |   |       7.jpg
+|   |   |       8.jpg
+|   |   |       9.jpg
+|   |   |       
+|   |   +---logo
+|   |   |       logo.png
+|   |   |       logo1.png
+|   |   |       
+|   |   +---misc
+|   |   |       appstore.png
+|   |   |       payments.png
+|   |   |       playmarket.png
+|   |   |       
+|   |   +---posts
+|   |   |       .DS_Store
+|   |   |       1.jpg
+|   |   |       2.jpg
+|   |   |       3.jpg
+|   |   |       4.jpg
+|   |   |       
+|   |   \---products
+|   |           25c9ff97-47b9-4150-a98b-544409e93e98.png
+|   |           302a0f94-5da9-4c86-9de4-7bbed61346c8.png
+|   |           3247c0e1-aa2e-4809-8b45-40c845cb5d60.png
+|   |           584bf80c-e607-4bb3-8947-bac2d07abcbf.png
+|   |           665a2fdc-c2e7-4cfe-92a8-1aad4a2bf7d5.png
+|   |           74487567-ed4a-45f0-b4b2-66f2be2ecaf5.png
+|   |           9a18bb38-9f5f-4db5-b635-4b982caa1812.png
+|   |           a60d055e-7a77-45f2-a317-66a9dca75697.png
+|   |           acfa5fa7-6439-45b7-b9e4-324dbcca13c5.png
+|   |           b3a106af-c799-4267-a7ed-56a8a74f1694.png
+|   |           cb556cf5-9ee7-440c-99d5-94f2816fc63f.png
+|   |           cf97a162-4e2a-4c1d-a699-0810bc2d5dca.png
+|   |           e49c16f2-3729-44b5-af7d-9328a799b352.png
+|   |           e9a26152-b519-401d-a7a7-7c8a766745bf.png
+|   |           
+|   +---js
+|   |       bootstrap.bundle.min.js
+|   |       jquery-2.0.0.min.js
+|   |       script.js
+|   |       
+|   \---sass
+|       |   .DS_Store
+|       |   bootstrap.scss
+|       |   responsive.scss
+|       |   ui.scss
+|       |   _variables-custom.scss
+|       |   
+|       +---bootstrap-assets
+|       |   |   _alert.scss
+|       |   |   _badge.scss
+|       |   |   _bootstrap.scss
+|       |   |   _breadcrumb.scss
+|       |   |   _button-group.scss
+|       |   |   _buttons.scss
+|       |   |   _card.scss
+|       |   |   _carousel.scss
+|       |   |   _close.scss
+|       |   |   _code.scss
+|       |   |   _custom-forms.scss
+|       |   |   _dropdown.scss
+|       |   |   _forms.scss
+|       |   |   _functions.scss
+|       |   |   _grid.scss
+|       |   |   _images.scss
+|       |   |   _input-group.scss
+|       |   |   _jumbotron.scss
+|       |   |   _list-group.scss
+|       |   |   _media.scss
+|       |   |   _mixins.scss
+|       |   |   _modal.scss
+|       |   |   _nav.scss
+|       |   |   _navbar.scss
+|       |   |   _pagination.scss
+|       |   |   _popover.scss
+|       |   |   _print.scss
+|       |   |   _progress.scss
+|       |   |   _reboot.scss
+|       |   |   _root.scss
+|       |   |   _spinners.scss
+|       |   |   _tables.scss
+|       |   |   _toasts.scss
+|       |   |   _tooltip.scss
+|       |   |   _transitions.scss
+|       |   |   _type.scss
+|       |   |   _utilities.scss
+|       |   |   _variables.scss
+|       |   |   
+|       |   +---mixins
+|       |   |       _alert.scss
+|       |   |       _background-variant.scss
+|       |   |       _badge.scss
+|       |   |       _border-radius.scss
+|       |   |       _box-shadow.scss
+|       |   |       _breakpoints.scss
+|       |   |       _buttons.scss
+|       |   |       _caret.scss
+|       |   |       _clearfix.scss
+|       |   |       _deprecate.scss
+|       |   |       _float.scss
+|       |   |       _forms.scss
+|       |   |       _gradients.scss
+|       |   |       _grid-framework.scss
+|       |   |       _grid.scss
+|       |   |       _hover.scss
+|       |   |       _image.scss
+|       |   |       _list-group.scss
+|       |   |       _lists.scss
+|       |   |       _nav-divider.scss
+|       |   |       _pagination.scss
+|       |   |       _reset-text.scss
+|       |   |       _resize.scss
+|       |   |       _screen-reader.scss
+|       |   |       _size.scss
+|       |   |       _table-row.scss
+|       |   |       _text-emphasis.scss
+|       |   |       _text-hide.scss
+|       |   |       _text-truncate.scss
+|       |   |       _transition.scss
+|       |   |       _visibility.scss
+|       |   |       
+|       |   +---utilities
+|       |   |       _align.scss
+|       |   |       _background.scss
+|       |   |       _borders.scss
+|       |   |       _clearfix.scss
+|       |   |       _display.scss
+|       |   |       _embed.scss
+|       |   |       _flex.scss
+|       |   |       _float.scss
+|       |   |       _overflow.scss
+|       |   |       _position.scss
+|       |   |       _screenreaders.scss
+|       |   |       _shadows.scss
+|       |   |       _sizing.scss
+|       |   |       _spacing.scss
+|       |   |       _stretched-link.scss
+|       |   |       _text.scss
+|       |   |       _visibility.scss
+|       |   |       
+|       |   \---vendor
+|       |           _rfs.scss
+|       |           
+|       \---ui-assets
+|           |   .DS_Store
+|           |   _rtl-override.scss
+|           |   
+|           +---components
+|           |       _buttons.scss
+|           |       _cards-item.scss
+|           |       _elements.scss
+|           |       _forms.scss
+|           |       _items.scss
+|           |       _lists.scss
+|           |       _menu.scss
+|           |       _plugin-styles.scss
+|           |       
+|           +---helpers
+|           |       .DS_Store
+|           |       _bg.scss
+|           |       _helper-classes.scss
+|           |       _mixins.scss
+|           |       _typography.scss
+|           |       
+|           +---pages
+|           |       _page-account.scss
+|           |       _page-base.scss
+|           |       _page-detail.scss
+|           |       _page-home.scss
+|           |       _page-listing.scss
+|           |       _page-order.scss
+|           |       
+|           \---sections
+|                   _footer.scss
+|                   _header.scss
+|                   _sidebar.scss
+|                   
++---components
+|       Footer.jsx
+|       Header.jsx
+|       PrivateRoute.jsx
+|       ProductCard.jsx
+|       ProtectedRoute.jsx
+|       
++---layouts
+|       Home.jsx
+|       Main.js
+|       MainLayout.jsx
+|       
+\---pages
+    +---cart
+    |       Cart.jsx
+    |       Checkout.jsx
+    |       CheckoutSuccess.jsx
+    |       
+    +---home
+    |       Blog.jsx
+    |       Category.jsx
+    |       NewProducts.jsx
+    |       Product.jsx
+    |       ProductCard.jsx
+    |       Recommended.js
+    |       SaleProducts.jsx
+    |       Slider.js
+    |       Testimonial.jsx
+    |       
+    +---products
+    |       ProductDetail.jsx
+    |       Products.jsx
+    |       
+    \---user
+            Login.jsx
+            PrivateRoute.jsx
+            Profile.jsx
+            Register.jsx
+            
